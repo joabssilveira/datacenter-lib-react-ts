@@ -76,7 +76,7 @@ export interface IDetailsComponentProps extends React.DetailedHTMLProps<React.HT
 export const DetailsComponent: React.FC<IDetailsComponentProps> = ({ children, footer, headerProps, contentProps, floatBtnProps, ...props }) => {
   const { hide: floatBtnPropsHide, ...floatBtnPropsRest } = floatBtnProps ?? {}
 
-  return <div {...props} id={props.id ?? 'DetailsComponent'} style={{display: 'flex', flexDirection: 'column'}}>
+  return <div {...props} id={props.id ?? 'DetailsComponent'} style={{ display: 'flex', flexDirection: 'column', ...props.style }}>
     <HeaderComponent
       {...headerProps} className={`${headerProps?.className}`}
     />
@@ -85,6 +85,7 @@ export const DetailsComponent: React.FC<IDetailsComponentProps> = ({ children, f
       display: 'flex',
       flexDirection: 'column',
       gap: 20,
+      ...contentProps?.style,
     }}>
       {children}
     </form>

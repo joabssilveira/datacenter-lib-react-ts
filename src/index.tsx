@@ -39,10 +39,10 @@ import {
   OutlinedInput,
   OutlinedInputProps,
   OutlinedInputPropsBase,
-  OutlinedSelect,
-  OutlinedTextarea,
   OutlinedObjectInput,
   OutlinedObjectInputProps,
+  OutlinedSelect,
+  OutlinedTextarea,
 } from './components/common/inputs'
 import {
   OutlinedDatePickerComponent,
@@ -101,6 +101,19 @@ import {
   useCommonSettings,
 } from './providers/commonSettingsProvider'
 
+// redux
+import {
+  type HubUpdatesState,
+  CrudType,
+  type DateTimeUnix,
+  type EntityCreated,
+  type EntityCrud,
+  type EntityDeleted,
+  type EntityKeyValue,
+  type EntityUpdated,
+  type UpdatedList,
+} from './redux/reducers/updates.slice'
+
 // style
 import {
   themeDark,
@@ -151,12 +164,12 @@ export {
 }
 
 export {
-  OutlinedObjectInput,
-  OutlinedObjectInputProps,
+  type HubUpdatesState,
   CommonSettingsProvider,
   CrudModelStatus,
   CrudModelStatusType,
   CrudOp,
+  CrudType,
   DetailsComponent,
   DetailsGridComponent,
   DetailsGridComponentItem,
@@ -181,6 +194,8 @@ export {
   OutlinedInputMaskProps,
   OutlinedInputProps,
   OutlinedInputPropsBase,
+  OutlinedObjectInput,
+  OutlinedObjectInputProps,
   OutlinedSelect,
   OutlinedTextarea,
   SearchInputComponent,
@@ -198,6 +213,13 @@ export {
   themeDark,
   themeInput,
   themeLight,
-  useCommonSettings
+  useCommonSettings,
+  type DateTimeUnix,
+  type EntityCreated,
+  type EntityCrud,
+  type EntityDeleted,
+  type EntityKeyValue,
+  type EntityUpdated,
+  type UpdatedList
 }
 
