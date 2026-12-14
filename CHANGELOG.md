@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.1.0](https://github.com/joabssilveira/datacenter-lib-react-ts/compare/v1.0.28...v1.1.0) (2026-12-14)
+
+
+### Features
+
+* fix details and resources ([eecaf8e](https://github.com/joabssilveira/datacenter-lib-react-ts/commit/eecaf8ed3723860c212bd4c585fa3c881023fa9c))
+
 ### [1.0.28](https://github.com/joabssilveira/datacenter-lib-react-ts/compare/v1.0.27...v1.0.28) (2026-11-21)
 
 ### [1.0.27](https://github.com/joabssilveira/datacenter-lib-react-ts/compare/v1.0.26...v1.0.27) (2026-10-07)
