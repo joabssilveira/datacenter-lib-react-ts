@@ -43,16 +43,16 @@ export const UserDropdownMenu = ({
             sx: { p: 0 }
           }
         }}
-        // PaperProps={{
-        //   sx: {
-        //     marginTop: .5,
-        //     minWidth: 260,
-        //     borderRadius: 2,
-        //     boxShadow: "0 8px 24px rgba(0,0,0,0.12)",
-        //     overflow: "hidden",
-        //   },
-        // }}
-        // MenuListProps={{ sx: { p: 0 } }}
+      // PaperProps={{
+      //   sx: {
+      //     marginTop: .5,
+      //     minWidth: 260,
+      //     borderRadius: 2,
+      //     boxShadow: "0 8px 24px rgba(0,0,0,0.12)",
+      //     overflow: "hidden",
+      //   },
+      // }}
+      // MenuListProps={{ sx: { p: 0 } }}
       >
         <MenuItem
           onClick={onProfile}

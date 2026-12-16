@@ -2,8 +2,8 @@ import PersonIcon from "@mui/icons-material/Person"
 import { Avatar, IconButton } from "@mui/material"
 import { IUser } from "datacenter-lib-common-ts"
 import React, { useState } from "react"
-import { UserDropdownMenu } from './userDropdownMenu'
 import { useAuth } from "./authHook"
+import { UserDropdownMenu } from './userDropdownMenu'
 
 export interface IUserOptionsComponentProps {
   user: IUser,

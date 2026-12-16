@@ -93,6 +93,12 @@ import {
 import {
   StepperFinishConfirmComponent,
 } from './components/stepper/finishConfirm'
+import {
+  WorkgroupAndUnitTextComponent,
+} from './components/workgroupAndUnitText/workgroupAndUnitText'
+import {
+  WorkgroupLicenseTextComponent,
+} from './components/workgroupLicenseText/licenseText'
 
 // providers
 import {
@@ -103,7 +109,6 @@ import {
 
 // redux
 import {
-  type HubUpdatesState,
   CrudType,
   type DateTimeUnix,
   type EntityCreated,
@@ -111,8 +116,13 @@ import {
   type EntityDeleted,
   type EntityKeyValue,
   type EntityUpdated,
+  type HubUpdatesState,
   type UpdatedList,
 } from './redux/reducers/updates.slice'
+
+import {
+  type SortSettings,
+} from './redux/common'
 
 // style
 import {
@@ -164,7 +174,7 @@ export {
 }
 
 export {
-  type HubUpdatesState,
+  WorkgroupLicenseTextComponent,
   CommonSettingsProvider,
   CrudModelStatus,
   CrudModelStatusType,
@@ -176,7 +186,7 @@ export {
   DetailsGridComponentProps,
   DetailsStatus,
   EditController,
-  EditWizardController,
+  EditWizardController, 
   ExtendedDescription,
   FlexGrowComponent,
   HeaderComponent,
@@ -208,7 +218,8 @@ export {
   StepContentStyled,
   StepInputStyled,
   StepTitleStyled,
-  StepperFinishConfirmComponent,
+  StepperFinishConfirmComponent, 
+  WorkgroupAndUnitTextComponent, 
   getInputValidation,
   themeDark,
   themeInput,
@@ -219,7 +230,9 @@ export {
   type EntityCrud,
   type EntityDeleted,
   type EntityKeyValue,
-  type EntityUpdated,
+  type EntityUpdated, 
+  type HubUpdatesState, 
+  type SortSettings, 
   type UpdatedList
 }
 
