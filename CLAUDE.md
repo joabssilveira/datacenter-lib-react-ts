@@ -1,0 +1,1 @@
+contem as estruturas base do datacenter no que diz respeito a frontend react e pode ser utilizado tanto pelas apps nativas do datacenter quanto por quem precisa se integrar ao datacenter dentro do monorepo xprojects ou via npm ja que a lib esta publicada la; 

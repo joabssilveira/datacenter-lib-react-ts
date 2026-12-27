@@ -1,0 +1,7 @@
+@use 'datacenter-lib-react-ts/src/style/index.module.scss' as style;
+
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: style.$default-gap;
+}

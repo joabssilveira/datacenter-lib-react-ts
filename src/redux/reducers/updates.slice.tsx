@@ -1,4 +1,4 @@
-// import { createSlice, PayloadAction } from '@reduxjs/toolkit'
+import { createSlice, PayloadAction } from '@reduxjs/toolkit'
 
 // valor da chave (pk)
 export type EntityKeyValue = any
@@ -37,30 +37,30 @@ export interface EntityDeleted extends EntityCrud {
 
 export type UpdatedList = Record<EntityKeyValue, EntityCrud>
 
-// export type HubUpdateValueAction = { updatedEntityName: keyof typeof initState, value: UpdatedList }
+export type HubUpdateValueAction = { updatedEntityName: keyof typeof initState, value: UpdatedList }
 
 export type HubUpdatesState = {
-  // identityDocuments?: UpdatedList,
-  // medications?: UpdatedList,
-  // healthConditionCatalog?: UpdatedList,
+  identityDocuments?: UpdatedList,
+  medications?: UpdatedList,
+  healthConditionCatalogs?: UpdatedList,
 }
 
-// const initState: HubUpdatesState = {
+const initState: HubUpdatesState = {
 
-// }
+}
 
-// export const hubUpdatesSlice = createSlice({
-//   name: 'hubUpdatesSlice',
-//   initialState: initState,
-//   reducers: {
-//     updateValue: (state, action: PayloadAction<HubUpdateValueAction>) => {
-//       state[action.payload.updatedEntityName] = action.payload.value
-//     },
-//   },
-// })
+export const hubUpdatesSlice = createSlice({
+  name: 'hubUpdatesSlice',
+  initialState: initState,
+  reducers: {
+    updateValue: (state, action: PayloadAction<HubUpdateValueAction>) => {
+      state[action.payload.updatedEntityName] = action.payload.value
+    },
+  },
+})
 
-// export const {
-//   updateValue: hubUpdateValue,
-// } = hubUpdatesSlice.actions
+export const {
+  updateValue: hubUpdateValue,
+} = hubUpdatesSlice.actions
 
-// export default hubUpdatesSlice.reducer
+export default hubUpdatesSlice.reducer
