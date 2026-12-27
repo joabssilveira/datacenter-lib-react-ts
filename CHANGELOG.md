@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.3.0](https://github.com/joabssilveira/datacenter-lib-react-ts/compare/v1.2.0...v1.3.0) (2026-12-27)
+
+
+### Features
+
+* telas de pessoas, documentos, saude e medicamentos; remove modulo auth ([e3e8375](https://github.com/joabssilveira/datacenter-lib-react-ts/commit/e3e837540388edc84a839cf8077307c3e111e23f))
+
 ## [1.2.0](https://github.com/joabssilveira/datacenter-lib-react-ts/compare/v1.1.1...v1.2.0) (2026-12-16)
 
 
