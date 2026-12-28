@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.3.1](https://github.com/joabssilveira/datacenter-lib-react-ts/compare/v1.3.0...v1.3.1) (2026-12-28)
+
+
+### Bug Fixes
+
+* importa o style base por caminho relativo (quebrava com o exports do pacote) ([5ae1b67](https://github.com/joabssilveira/datacenter-lib-react-ts/commit/5ae1b6790742cd43d9ccede4ba6564547545c640))
+
 ## [1.3.0](https://github.com/joabssilveira/datacenter-lib-react-ts/compare/v1.2.0...v1.3.0) (2026-12-27)
 
 
